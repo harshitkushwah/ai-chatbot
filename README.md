@@ -20,19 +20,10 @@ chatbot/
 pip install -r requirements.txt
 ```
 
-### 2. Set your Anthropic API key
-```bash
-# macOS / Linux
-export ANTHROPIC_API_KEY="your-api-key-here"
+### 2. Download ollama and set it up
 
-# Windows (cmd)
-set ANTHROPIC_API_KEY=your-api-key-here
 
-# Windows (PowerShell)
-$env:ANTHROPIC_API_KEY="your-api-key-here"
-```
 
-Get your API key at: https://console.anthropic.com
 
 ### 3. Run the app
 ```bash
